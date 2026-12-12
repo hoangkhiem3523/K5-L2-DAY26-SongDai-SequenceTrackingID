@@ -1,1 +1,21 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Pedestrian,nguoi di bo ao nau ngoai cung via he phai,0,3,1
+2,Pedestrian,nguoi di bo ao khoac toi thu 2 via he phai,0,8,1
+3,Pedestrian,nguoi di bo ao trang ben trai nhom 5 nguoi via he phai,0,10,1
+4,Pedestrian,nguoi di bo toc dai thu 3 via he phai,0,7,1
+5,Pedestrian,nguoi di bo ao xam thu 4 via he phai,0,6,1
+6,Car,xe hatchback xanh do ben trai gan xe ghi hinh,0,11,1
+7,Pedestrian,nguoi di bo ao trang di phia truoc tren via he phai,0,15,1
+8,Car,xe Mercedes den do ben trai thu 2,0,18,1
+9,Truck,xe tai/buyt thung trang chay giua duong huong +X,0,24,1
+10,Cyclist,nguoi di xe dap chay nguoc chieu ben trai,0,13,1
+11,Car,xe den coupe do ben trai thu 3,0,24,1
+12,Pedestrian,nguoi di bo ao xanh duong di nguoc chieu gan tram buyt,0,24,1
+13,Pedestrian,nguoi di bo ao caro trang xanh di nguoc chieu via he phai,0,24,1
+14,Van,xe Van VW T4 xanh chay nguoc chieu,1,21,1
+15,Car,xe hatchback den do ben trai thu 4,4,24,2
+16,Pedestrian,nguoi di bo thu 1 tren via he trai sau xe do,8,18,3
+17,Pedestrian,nguoi di bo thu 2 tren via he trai sau xe do,8,18,3
+18,Pedestrian,nguoi di bo ao den quan soc di nguoc chieu giua nhom 3 nguoi,8,24,3
+19,Pedestrian,nguoi di bo xa ben trai frame 8-11,8,11,3
+20,Pedestrian,nguoi di bo xa ben trai frame 10-11,10,11,3
