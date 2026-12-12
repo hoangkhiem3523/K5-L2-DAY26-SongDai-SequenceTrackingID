@@ -2,9 +2,9 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Tên nhóm: SongDai
+- Lớp / Level: K5-L2
+- Repo nhóm: `K5-L2-DAY26-SongDai-SequenceTrackingID`
 
 ## Thành viên
 
@@ -12,10 +12,11 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
+|   1 | Hoàng Sỹ Khiêm | 2A202603244 | hoangsikhiem3523@gmail.com | 0–3 | Trưởng nhóm (`TEAM.md`, ghép `tools/ghep.py`, quản lý repo & nộp form Phase 1) |
+|   2 | Hoàng Thuận Thiên | 2A202603270 | thienhoang20803@gmail.com | 3–7 | Giữ guideline (`QUYET_DINH.md`) |
+|   3 | Phan Hải Đăng | 2A202603229 | ... | 7–11 | Giữ sổ ID (`SO_ID.csv`) |
+|   4 | Hoàng Bá Đạt | TBD | ... | 11–16 | QC (`KIEM_CHEO.md`) |
+|   5 | Nguyễn Đức Anh | TBD | ... | 16–24 | Kiểm hướng & kích thước (`khac_biet*.csv`) + Viết báo cáo nhóm (`report/team/group_report.md`) |
 
 *(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
 
