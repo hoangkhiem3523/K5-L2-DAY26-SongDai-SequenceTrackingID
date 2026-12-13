@@ -2,9 +2,9 @@
 
 ## 1. Thông tin thành viên
 
-- Họ tên: Nguyễn Đức Anh
-- MSSV: 2A202603209
-- Email: nguyenducanhhd3838@gmail.com
+- Họ tên: (chờ thành viên tự điền)
+- MSSV: (chờ thành viên tự điền)
+- Email: (chờ thành viên tự điền)
 - STT trong nhóm (khớp `5.json`): 5
 - Khúc phụ trách (frame): 16–24 (gối frame 16 với STT 4)
 - Vai trò trong nhóm: Kiểm hướng & kích thước (`khac_biet*.csv`) + Viết báo cáo nhóm (`report/team/group_report.md`)

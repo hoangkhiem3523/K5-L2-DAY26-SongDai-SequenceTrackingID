@@ -2,9 +2,9 @@
 
 ## 1. Thông tin thành viên
 
-- Họ tên: Hoàng Thuận Thiên
-- MSSV: 2A202603270
-- Email: thienhoang20803@gmail.com
+- Họ tên: (chờ thành viên tự điền)
+- MSSV: (chờ thành viên tự điền)
+- Email: (chờ thành viên tự điền)
 - STT trong nhóm (khớp `2.json`): 2
 - Khúc phụ trách (frame): 3–7 (gối frame 3 với STT 1, gối frame 7 với STT 3)
 - Vai trò trong nhóm: Giữ guideline (`QUYET_DINH.md`)
