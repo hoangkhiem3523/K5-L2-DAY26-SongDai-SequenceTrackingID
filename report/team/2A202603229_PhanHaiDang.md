@@ -4,7 +4,7 @@
 
 - Họ tên: Phan Hải Đăng
 - MSSV: 2A202603229
-- Email: (theo danh sách lớp K5-L2)
+- Email: dangphan151295@gmail.com
 - STT trong nhóm (khớp `<số>.json`): 3
 - Khúc phụ trách (frame): 7–11 (5 frame; gối frame 7 với STT 2 và frame 11 với STT 4)
 - Vai trò trong nhóm: Giữ sổ ID (`SO_ID.csv`) và kiểm chéo khúc 11–16 của STT 4 (Hoàng Bá Đạt)
