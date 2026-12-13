@@ -1,34 +1,31 @@
-# Báo cáo cá nhân — Nguyễn Đức Anh - 2A202603209
+# Báo cáo cá nhân — Nguyễn Đức Anh (2A202603209)
 
 ## 1. Thông tin thành viên
 
-- Họ tên: Nguyễn Đức Anh
-- MSSV: 2A202603209
-- Email: nguyenducanhhd3838@gmail.com
-- STT trong nhóm (khớp `<số>.json`): 5 (`5.json`)
-- Khúc phụ trách (frame): 16–24 (9 frame; gối frame 16 với STT 4)
+- Họ tên: (chờ thành viên tự điền)
+- MSSV: (chờ thành viên tự điền)
+- Email: (chờ thành viên tự điền)
+- STT trong nhóm (khớp `5.json`): 5
+- Khúc phụ trách (frame): 16–24 (gối frame 16 với STT 4)
 - Vai trò trong nhóm: Kiểm hướng & kích thước (`khac_biet*.csv`) + Viết báo cáo nhóm (`report/team/group_report.md`)
 
 ## 2. Phần việc phụ trách
 
-- Tham gia hiệu chỉnh chung frame 0 và frame 12 theo `GUIDELINE.md` để thống nhất tiêu chuẩn vẽ cuboid và phân loại 5 lớp.
-- Gán cuboid 3D (Phase 1) và gộp Track + gắn `gid` (Phase 2) cho khúc cuối frame 16–24.
-- Kiểm chéo khúc frame 0–3 của STT 1 (Hoàng Sỹ Khiêm), rà soát sai lệch hướng/kích thước từ `khac_biet_p1.csv`, `khac_biet_p2.csv` và tổng hợp báo cáo nhóm `report/team/group_report.md`.
+Phụ trách gán cuboid 3D và tracking `gid` cho đoạn cuối dài 9 frame (`16–24`), thực hiện kiểm chéo khúc `0–3` của STT 1, rà soát sai lệch hướng và kích thước trong `khac_biet_p1.csv` / `khac_biet_p2.csv`, và tổng hợp báo cáo nhóm `report/team/group_report.md`.
 
 ## 3. Đóng góp cụ thể
 
-- **Hiệu chỉnh (frame 0 và 12):** Tham gia gán độc lập frame 0 và frame 12, đối chiếu với nhóm để chốt hướng mũi khối `+X` cho xe thùng trắng (`Truck`) và tiêu chí loại bỏ vật ra khỏi trường nhìn camera.
-- **Phase 1 (cuboid):** Gán đầy đủ 62 cuboid chế độ Shape cho 9 frame cuối 16–24 (`nop_bai/p1/goc/5.json` và `nop_bai/p1/5.json`), phối hợp cùng STT 4 (Hoàng Bá Đạt) tinh chỉnh lại kích thước/vị trí cho khớp frame gối 16 và quỹ đạo di chuyển ở các frame 19, 21–24.
-- **Kiểm chéo & sửa lỗi:** Kiểm chéo khúc 0–3 của STT 1 (Hoàng Sỹ Khiêm), đối chiếu hướng mũi khối, kích thước và số lượng vật (điều chỉnh từ 56 xuống 55 khối ở bản sau sửa Phase 1); phân tích file `khac_biet_p1.csv` (giảm từ 54 xuống 0 dòng) và `khac_biet_p2.csv` (0 lỗi `gid`/lớp/hướng).
-- **Phase 2 (tracking & `gid`):** Gộp 10 Track (`gid` `8, 9, 11, 12, 13, 14, 15, 16, 17, 18`) khớp `SO_ID.csv` cho khúc 16–24, xử lý đúng `Occluded` cho xe đen coupe `gid 11` (frame 17–20), `Outside` cho các vật rời khung hình và giữ `Truck` `gid 9` tới hết frame 24; xuất `nop_bai/p2/5.json` và `nop_bai/p2/goc/5.json`, đồng thời hoàn thiện `report/team/group_report.md`.
+- **Hiệu chỉnh (frame 0 và 12):** Tham gia đối chiếu chuẩn lớp, kích thước và hướng trên frame mẫu; xác định rõ hướng quay đuôi (`+X`) của xe đỗ thứ 4 (`Car4`, `gid = 15`) khi nhìn cận cảnh ở các frame cuối để đồng bộ ngược lại cho đầu chuỗi.
+- **Phase 1 (cuboid):** Hoàn thành 62 cuboid trên 9 frame `16–24` (bám theo độ dốc mặt đường tăng dần từ `z = -0.57` lên `+0.49`), tách rõ 3 người đi bộ đi ngược chiều sát nhau trên vỉa hè phải và đánh dấu `truncated = có` cho `Car2` (f17–18) và `Van1` (f20–21).
+- **Kiểm chéo & sửa lỗi:** Kiểm chéo khúc `0–3` của STT 1 (góp ý siết đáy hộp sát vỉa hè và đỉnh hộp sát đầu/nóc), đồng thời rà bảng `khac_biet_p1.csv` / `khac_biet_p2.csv` để đồng bộ kích thước và loại bỏ sai lệch > 15% tại các frame gối.
+- **Phase 2 (tracking & `gid`):** Nối 10 Track liên tục trên khúc `16–24` theo đúng `SO_ID.csv` (`gid` `8, 9, 11, 12, 13, 14, 15, 16, 17, 18`), đánh dấu `Occluded` cho `Car3` (`gid = 11`) bị `Van1` che ở frame `17–20` và giữ nguyên `gid = 15` cho `Car4` khi hiện lại từ frame 19.
 
 ## 4. Bằng chứng
 
 - Bản gốc cá nhân: `nop_bai/p1/goc/5.json`, `nop_bai/p2/goc/5.json`
 - Bản sau sửa: `nop_bai/p1/5.json`, `nop_bai/p2/5.json`
-- Ghi nhận khác: `report/team/group_report.md`, `KIEM_CHEO.md`, `SO_ID.csv`
+- Báo cáo & kiểm chéo: `report/team/group_report.md`, `KIEM_CHEO.md`
 
 ## 5. Tự đánh giá và bài học rút ra
 
-- Nắm chắc cách căn chỉnh hướng và kích thước khối 3D ổn định theo quỹ đạo dài (9 frame cuối 16–24) cũng như cách đánh dấu `Occluded (Q)` khi vật bị che khuất tạm thời để không làm đứt Track.
-- Hiểu cách đọc và phân tích báo cáo bất đồng `khac_biet_p1.csv`, `khac_biet_p2.csv` nhằm phối hợp cả nhóm xử lý triệt để các lỗi tại frame gối trước khi nộp bài.
+Đoạn `16–24` có số vật ít hơn nhưng độ dốc mặt đường thay đổi mạnh và có nhiều ca che khuất tạm thời (`Car3`, `Car4`), nên việc kiểm tra đồng thời 3 hình chiếu và giữ cố định `gid` qua khoảng che khuất là yếu tố quyết định để không bị đứt Track khi ghép toàn nhóm.
